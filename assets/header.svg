@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Danil Sidorov — DogNellaf</title>
+  <desc id="desc">Interactive exhibits and business automation. C#, Unity, Python.</desc>
+  <rect width="1280" height="400" rx="16" fill="#12110f"/>
+  <g fill="none" stroke="#f1eee8" stroke-opacity=".08">
+    <path d="M856 0v400M936 0v400M1016 0v400M1096 0v400M1176 0v400M1256 0v400M816 80h464M816 160h464M816 240h464M816 320h464"/>
+  </g>
+  <g fill="none" stroke="#b8aa85" stroke-width="1.5">
+    <path d="m1036 76 132 76v152l-132 76-132-76V152Z"/>
+    <path d="m904 152 132 76 132-76M1036 228v152"/>
+    <path d="m1036 76 0 152" stroke-opacity=".35"/>
+    <path d="m904 304 132-76 132 76" stroke-opacity=".35"/>
+    <circle cx="1036" cy="228" r="6" fill="#b8aa85" stroke="none"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="62" fill="#b8aa85" font-size="15" letter-spacing="4">DOGNELLAF</text>
+    <text x="52" y="160" fill="#f1eee8" font-size="76" font-weight="700" letter-spacing="-3">Danil Sidorov</text>
+    <text x="56" y="216" fill="#f1eee8" font-size="26">Interactive exhibits.</text>
+    <text x="56" y="253" fill="#f1eee8" font-size="26">Business automation.</text>
+    <path d="M56 300h696" stroke="#39352e"/>
+    <text x="56" y="344" fill="#a49f95" font-size="16">C# / Unity / Python</text>
+    <text x="752" y="344" text-anchor="end" fill="#b8aa85" font-size="16">dognellaf.com ↗</text>
+  </g>
+</svg>
